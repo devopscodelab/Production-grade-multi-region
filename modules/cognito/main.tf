@@ -47,7 +47,7 @@ resource "aws_cognito_user_pool_client" "main" {
   ]
 
   generate_secret                      = false
-  prevent_user_existence_errors         = "ENABLED"
+  prevent_user_existence_errors        = "ENABLED"
   allowed_oauth_flows_user_pool_client = false
 }
 

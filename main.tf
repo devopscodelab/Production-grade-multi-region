@@ -78,11 +78,11 @@ module "lambda_greeter_us_east_1" {
     aws = aws.us_east_1
   }
 
-  project_name       = var.project_name
-  region             = "us-east-1"
-  email              = var.email
-  repo_url           = var.repo_url
-  sns_topic_arn      = var.sns_topic_arn
+  project_name        = var.project_name
+  region              = "us-east-1"
+  email               = var.email
+  repo_url            = var.repo_url
+  sns_topic_arn       = var.sns_topic_arn
   dynamodb_table_name = module.dynamodb_us_east_1.table_name
   dynamodb_table_arn  = module.dynamodb_us_east_1.table_arn
 }
@@ -108,15 +108,15 @@ module "api_gateway_us_east_1" {
     aws = aws.us_east_1
   }
 
-  project_name             = var.project_name
-  region                   = "us-east-1"
-  cognito_user_pool_arn    = module.cognito.user_pool_arn
-  cognito_user_pool_id     = module.cognito.user_pool_id
-  cognito_client_id        = module.cognito.client_id
-  greeter_lambda_arn       = module.lambda_greeter_us_east_1.function_arn
-  greeter_lambda_name      = module.lambda_greeter_us_east_1.function_name
-  dispatcher_lambda_arn    = module.ecs_dispatcher_us_east_1.dispatcher_lambda_arn
-  dispatcher_lambda_name   = module.ecs_dispatcher_us_east_1.dispatcher_lambda_name
+  project_name           = var.project_name
+  region                 = "us-east-1"
+  cognito_user_pool_arn  = module.cognito.user_pool_arn
+  cognito_user_pool_id   = module.cognito.user_pool_id
+  cognito_client_id      = module.cognito.client_id
+  greeter_lambda_arn     = module.lambda_greeter_us_east_1.function_arn
+  greeter_lambda_name    = module.lambda_greeter_us_east_1.function_name
+  dispatcher_lambda_arn  = module.ecs_dispatcher_us_east_1.dispatcher_lambda_arn
+  dispatcher_lambda_name = module.ecs_dispatcher_us_east_1.dispatcher_lambda_name
 }
 
 # =============================================================================
@@ -148,11 +148,11 @@ module "lambda_greeter_eu_west_1" {
     aws = aws.eu_west_1
   }
 
-  project_name       = var.project_name
-  region             = "eu-west-1"
-  email              = var.email
-  repo_url           = var.repo_url
-  sns_topic_arn      = var.sns_topic_arn
+  project_name        = var.project_name
+  region              = "eu-west-1"
+  email               = var.email
+  repo_url            = var.repo_url
+  sns_topic_arn       = var.sns_topic_arn
   dynamodb_table_name = module.dynamodb_eu_west_1.table_name
   dynamodb_table_arn  = module.dynamodb_eu_west_1.table_arn
 }
@@ -178,13 +178,13 @@ module "api_gateway_eu_west_1" {
     aws = aws.eu_west_1
   }
 
-  project_name             = var.project_name
-  region                   = "eu-west-1"
-  cognito_user_pool_arn    = module.cognito.user_pool_arn
-  cognito_user_pool_id     = module.cognito.user_pool_id
-  cognito_client_id        = module.cognito.client_id
-  greeter_lambda_arn       = module.lambda_greeter_eu_west_1.function_arn
-  greeter_lambda_name      = module.lambda_greeter_eu_west_1.function_name
-  dispatcher_lambda_arn    = module.ecs_dispatcher_eu_west_1.dispatcher_lambda_arn
-  dispatcher_lambda_name   = module.ecs_dispatcher_eu_west_1.dispatcher_lambda_name
+  project_name           = var.project_name
+  region                 = "eu-west-1"
+  cognito_user_pool_arn  = module.cognito.user_pool_arn
+  cognito_user_pool_id   = module.cognito.user_pool_id
+  cognito_client_id      = module.cognito.client_id
+  greeter_lambda_arn     = module.lambda_greeter_eu_west_1.function_arn
+  greeter_lambda_name    = module.lambda_greeter_eu_west_1.function_name
+  dispatcher_lambda_arn  = module.ecs_dispatcher_eu_west_1.dispatcher_lambda_arn
+  dispatcher_lambda_name = module.ecs_dispatcher_eu_west_1.dispatcher_lambda_name
 }
